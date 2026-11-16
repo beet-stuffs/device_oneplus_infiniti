@@ -90,7 +90,12 @@ module = ExtractUtilsModule(
     add_firmware_proprietary_file=True,
 )
 
-add_generated_thermal_engine_config(module)
+add_generated_thermal_engine_config(
+    module,
+    # The power HAL limits the CPU below this
+    min_temp=43,
+    cpu_limit='boostCeiling',
+)
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
