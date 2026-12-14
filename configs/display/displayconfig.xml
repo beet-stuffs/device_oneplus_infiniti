@@ -19,249 +19,283 @@
             <nits>1.0026</nits>
         </point>
         <point>
-            <value>0.000244</value>
+            <value>0.000231</value>
             <nits>1.0026</nits>
         </point>
         <point>
-            <value>0.000733</value>
+            <value>0.000693</value>
             <nits>1.0087</nits>
         </point>
         <point>
-            <value>0.001710</value>
+            <value>0.001616</value>
             <nits>1.0208</nits>
         </point>
         <point>
-            <value>0.003665</value>
+            <value>0.003463</value>
             <nits>1.0456</nits>
         </point>
         <point>
-            <value>0.007574</value>
+            <value>0.007156</value>
             <nits>1.0969</nits>
         </point>
         <point>
-            <value>0.011483</value>
+            <value>0.010849</value>
             <nits>1.1508</nits>
         </point>
         <point>
-            <value>0.015392</value>
+            <value>0.014543</value>
             <nits>1.2073</nits>
         </point>
         <point>
-            <value>0.019301</value>
+            <value>0.018236</value>
             <nits>1.2666</nits>
         </point>
         <point>
-            <value>0.023210</value>
+            <value>0.021929</value>
             <nits>1.3287</nits>
         </point>
         <point>
-            <value>0.027119</value>
+            <value>0.025623</value>
             <nits>1.3940</nits>
         </point>
         <point>
-            <value>0.031029</value>
+            <value>0.029317</value>
             <nits>1.4624</nits>
         </point>
         <point>
-            <value>0.034938</value>
+            <value>0.033010</value>
             <nits>1.5342</nits>
         </point>
         <point>
-            <value>0.038847</value>
+            <value>0.036704</value>
             <nits>1.6095</nits>
         </point>
         <point>
-            <value>0.042756</value>
+            <value>0.040397</value>
             <nits>1.6885</nits>
         </point>
         <point>
-            <value>0.046665</value>
+            <value>0.044090</value>
             <nits>1.7714</nits>
         </point>
         <point>
-            <value>0.050574</value>
+            <value>0.047784</value>
             <nits>1.8584</nits>
         </point>
         <point>
-            <value>0.054483</value>
+            <value>0.051477</value>
             <nits>1.9497</nits>
         </point>
         <point>
-            <value>0.058392</value>
+            <value>0.055170</value>
             <nits>2.0454</nits>
         </point>
         <point>
-            <value>0.062301</value>
+            <value>0.058864</value>
             <nits>2.1458</nits>
         </point>
         <point>
-            <value>0.070120</value>
+            <value>0.066251</value>
             <nits>2.3617</nits>
         </point>
         <point>
-            <value>0.077938</value>
+            <value>0.073638</value>
             <nits>2.9340</nits>
         </point>
         <point>
-            <value>0.085756</value>
+            <value>0.081025</value>
             <nits>3.6185</nits>
         </point>
         <point>
-            <value>0.093574</value>
+            <value>0.088411</value>
             <nits>4.3819</nits>
         </point>
         <point>
-            <value>0.101393</value>
+            <value>0.095799</value>
             <nits>5.2256</nits>
         </point>
         <point>
-            <value>0.109211</value>
+            <value>0.103186</value>
             <nits>6.1510</nits>
         </point>
         <point>
-            <value>0.117029</value>
+            <value>0.110572</value>
             <nits>7.1592</nits>
         </point>
         <point>
-            <value>0.124847</value>
+            <value>0.117959</value>
             <nits>8.2514</nits>
         </point>
         <point>
-            <value>0.140484</value>
+            <value>0.132733</value>
             <nits>10.6920</nits>
         </point>
         <point>
-            <value>0.156120</value>
+            <value>0.147507</value>
             <nits>13.4812</nits>
         </point>
         <point>
-            <value>0.171757</value>
+            <value>0.162281</value>
             <nits>16.6261</nits>
         </point>
         <point>
-            <value>0.187393</value>
+            <value>0.177054</value>
             <nits>20.1338</nits>
         </point>
         <point>
-            <value>0.203030</value>
+            <value>0.191829</value>
             <nits>24.0106</nits>
         </point>
         <point>
-            <value>0.218666</value>
+            <value>0.206602</value>
             <nits>28.2624</nits>
         </point>
         <point>
-            <value>0.234302</value>
+            <value>0.221375</value>
             <nits>32.8949</nits>
         </point>
         <point>
-            <value>0.249939</value>
+            <value>0.236150</value>
             <nits>37.9133</nits>
         </point>
         <point>
-            <value>0.281212</value>
+            <value>0.265697</value>
             <nits>49.1277</nits>
         </point>
         <point>
-            <value>0.312485</value>
+            <value>0.295245</value>
             <nits>61.9432</nits>
         </point>
         <point>
-            <value>0.343758</value>
+            <value>0.324793</value>
             <nits>76.3936</nits>
         </point>
         <point>
-            <value>0.375031</value>
+            <value>0.354340</value>
             <nits>92.5107</nits>
         </point>
         <point>
-            <value>0.406303</value>
+            <value>0.383887</value>
             <nits>110.3237</nits>
         </point>
         <point>
-            <value>0.437576</value>
+            <value>0.413435</value>
             <nits>129.8599</nits>
         </point>
         <point>
-            <value>0.468849</value>
+            <value>0.442982</value>
             <nits>151.1451</nits>
         </point>
         <point>
-            <value>0.500122</value>
+            <value>0.472530</value>
             <nits>174.2037</nits>
         </point>
         <point>
-            <value>0.531395</value>
+            <value>0.502078</value>
             <nits>199.0586</nits>
         </point>
         <point>
-            <value>0.562668</value>
+            <value>0.531625</value>
             <nits>225.7318</nits>
         </point>
         <point>
-            <value>0.593941</value>
+            <value>0.561173</value>
             <nits>254.2443</nits>
         </point>
         <point>
-            <value>0.625214</value>
+            <value>0.590720</value>
             <nits>284.6160</nits>
         </point>
         <point>
-            <value>0.656487</value>
+            <value>0.620268</value>
             <nits>316.8661</nits>
         </point>
         <point>
-            <value>0.687760</value>
+            <value>0.649816</value>
             <nits>351.0130</nits>
         </point>
         <point>
-            <value>0.719032</value>
+            <value>0.679362</value>
             <nits>387.0745</nits>
         </point>
         <point>
-            <value>0.750305</value>
+            <value>0.708910</value>
             <nits>425.0677</nits>
         </point>
         <point>
-            <value>0.781578</value>
+            <value>0.738458</value>
             <nits>465.0090</nits>
         </point>
         <point>
-            <value>0.812851</value>
+            <value>0.768005</value>
             <nits>506.9145</nits>
         </point>
         <point>
-            <value>0.844124</value>
+            <value>0.797553</value>
             <nits>550.7996</nits>
         </point>
         <point>
-            <value>0.858539</value>
+            <value>0.811173</value>
             <nits>571.6985</nits>
         </point>
         <point>
-            <value>0.875397</value>
+            <value>0.827101</value>
             <nits>596.6794</nits>
         </point>
         <point>
-            <value>0.906670</value>
+            <value>0.856648</value>
             <nits>644.5682</nits>
         </point>
         <point>
-            <value>0.937943</value>
+            <value>0.886196</value>
             <nits>694.4806</nits>
         </point>
         <point>
-            <value>0.969216</value>
+            <value>0.915744</value>
             <nits>746.4299</nits>
         </point>
         <point>
-            <value>1.000000</value>
+            <value>0.944829</value>
             <nits>799.5703</nits>
+        </point>
+        <point>
+            <value>0.957756</value>
+            <nits>894.9914</nits>
+        </point>
+        <point>
+            <value>0.969298</value>
+            <nits>981.3472</nits>
+        </point>
+        <point>
+            <value>0.980840</value>
+            <nits>1067.7030</nits>
+        </point>
+        <point>
+            <value>0.992382</value>
+            <nits>1154.0587</nits>
+        </point>
+        <point>
+            <value>1.000000</value>
+            <nits>1211.0536</nits>
         </point>
     </screenBrightnessMap>
 
+    <!-- Cap the sunlight boost at 800 nits when the phone is warm and at 571 nits when hot. -->
+    <thermalThrottling>
+        <brightnessThrottlingMap>
+            <brightnessThrottlingPoint>
+                <thermalStatus>moderate</thermalStatus>
+                <brightness>0.944829</brightness>
+            </brightnessThrottlingPoint>
+            <brightnessThrottlingPoint>
+                <thermalStatus>severe</thermalStatus>
+                <brightness>0.811173</brightness>
+            </brightnessThrottlingPoint>
+        </brightnessThrottlingMap>
+    </thermalThrottling>
+
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.858539</transitionPoint>
+        <transitionPoint>0.811173</transitionPoint>
         <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
 
         <minimumLux>10000</minimumLux>
@@ -271,15 +305,39 @@
         <timeMinSecs>60</timeMinSecs>          // Minimum time remaining required to switch
         </timing>                              //   HBM on for.
         <!-- How far HDR content may go above SDR white at a given SDR brightness. Same
-             calibration as the stock firmware. -->
+             calibration as the stock firmware, with HDR kept to 800 nits. -->
         <sdrHdrRatioMap>
             <point>
                 <sdrNits>2.000</sdrNits>
-                <hdrRatio>8.000</hdrRatio>
+                <hdrRatio>8.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>125.000</sdrNits>
+                <hdrRatio>6.4</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>160.000</sdrNits>
+                <hdrRatio>5.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>200.000</sdrNits>
+                <hdrRatio>4.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>267.000</sdrNits>
+                <hdrRatio>3.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>400.000</sdrNits>
+                <hdrRatio>2.0</hdrRatio>
             </point>
             <point>
                 <sdrNits>500.000</sdrNits>
                 <hdrRatio>1.5</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>800.000</sdrNits>
+                <hdrRatio>1.0</hdrRatio>
             </point>
         </sdrHdrRatioMap>
     </highBrightnessMode>
