@@ -22,8 +22,8 @@ PRODUCT_MODEL := CPH2745
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi_64-user 17 CP2A.260605.016 1793215540701 release-keys" \
-    BuildFingerprint=OnePlus/CPH2745IN/OP611FL1:17/CP2A.260605.016/B.R4T3.50a3663-29f0eba-29fce1c:user/release-keys \
+    BuildDesc="qssi_64-user 17 CP2A.260605.016 1795549395578 release-keys" \
+    BuildFingerprint=OnePlus/CPH2745IN/OP611FL1:17/CP2A.260605.016/B.R4T3.9e0c88_1d54cf4_1d4dd3d:user/release-keys \
     DeviceName=OP611FL1 \
     DeviceProduct=CPH2745 \
     SystemDevice=OP611FL1 \
