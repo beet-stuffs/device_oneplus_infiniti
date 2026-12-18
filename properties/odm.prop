@@ -7,3 +7,6 @@ ro.vendor.oplus.sensor.brl_receive=true
 ro.vendor.oplus.sensor.high_pwm_rgb=true
 ro.vendor.oplus.sensor.lb_algo=true
 ro.vendor.oplus.sensor.use_black_mode=true
+# Worst case screen leak into the under-display light sensor (white screen)
+ro.vendor.oplus.sensor.fusionlight_leak_lux=48
+ro.vendor.oplus.sensor.fusionlight_leak_dbv=3035
