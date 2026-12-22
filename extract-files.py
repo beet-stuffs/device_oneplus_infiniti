@@ -91,7 +91,16 @@ module = ExtractUtilsModule(
 )
 
 add_generated_thermal_engine_config(
-    module, min_temp=0, cpu_limit='boostCeiling'
+    module,
+    min_temp=0,
+    cpu_limit='boostCeiling',
+    performance_cpu_limits={
+        # Just below the maximum: thermal-engine never writes an unlimited level,
+        # so limits left behind by the previous config would stay.
+        1: [3513600, 4339200],
+        35: [2899200, 2880000],
+        39: [2745600, 2438400],
+    },
 )
 
 if __name__ == '__main__':
