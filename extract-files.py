@@ -4,6 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import json
+import struct
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -16,8 +19,13 @@ from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
 )
+from extract_utils.utils import run_cmd_bytes
 from extract_utils_oplus import (
     add_generated_thermal_engine_config,
+)
+from extract_utils_oplus.thermal_engine import (
+    HORAE_KEY,
+    read_horae_config,
 )
 
 namespace_imports = [
@@ -32,6 +40,24 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
 
+def horae_add_china_project(ctx, file, file_path: str, *args, **kwargs):
+    # The global firmware only has the shell temperature model of the global
+    # variant. Without one, horae reports the battery temperature instead.
+    # The China firmware has the same model.
+    config = read_horae_config(file_path)
+    config.setdefault('24831', config['24863'])
+
+    data = json.dumps(config).encode()
+    data = struct.pack('<I', len(data)) + data
+    data += bytes(-len(data) % 16)
+    data = run_cmd_bytes(
+        ['openssl', 'enc', '-aes-128-cbc', '-K', HORAE_KEY, '-iv', '0' * 32, '-nopad'],
+        data=data,
+    )
+    with open(file_path, 'wb') as f:
+        f.write(data)
+
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     (
@@ -40,6 +66,8 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/etc/horae/horae_target.conf': blob_fixup()
+        .call(horae_add_china_project, need_tmp_dir=False),
     'odm/etc/init/init.camera_process.rc': blob_fixup()
         .regex_replace('    delete_recursion', '    #delete_recursion'),
     (
